@@ -4,7 +4,7 @@ Welcome to the Lsploit wiki!
 ## 主文件夹
 ### order.py
 ```python
-cve_info() '''打印漏洞播报，无返回值'''
+cve_info() #打印漏洞播报，无返回值
 ```
 ### lp.py
 ```python
